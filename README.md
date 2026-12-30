@@ -33,4 +33,18 @@ A 140 BPM trance/space-inspired arrangement featuring sidechained supersaws, dyn
 
 ## License
 
-MIT
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+You are free to:
+* **Share** — copy and redistribute the code/material in any medium or format.
+* **Adapt** — remix, transform, and build upon the material.
+
+Under the following terms:
+* **Attribution (BY)** — you must give appropriate credit to **Sciau**, provide a link to the license, and indicate if changes were made.
+* **NonCommercial (NC)** — you may not use the material for commercial purposes.
+* **ShareAlike (SA)** — if you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+
+See the [`LICENSE`](./LICENSE) file for the full details.
+
